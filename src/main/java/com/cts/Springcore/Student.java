@@ -38,7 +38,11 @@ public class Student {
 	public void setFees(double fees) {
 		this.fees = fees;
 	}
-	
+	@Override
+	public String toString() {
+		return "Student Details [studentId=" + studentId + ", studentName=" + studentName + ", course=" + course + ", fees="
+				+ fees + "]";
+	}
 	
 	
 
