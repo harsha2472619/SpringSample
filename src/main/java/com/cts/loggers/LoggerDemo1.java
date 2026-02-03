@@ -19,7 +19,6 @@ student.setName("Harsha");
 student.setRollno(21);
 int r = student.getRollno();
 System.out.println(student);
-System.out.println(r);
  
  
 	}
